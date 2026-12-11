@@ -1,8 +1,6 @@
 # 🪨 A Stone In Rain
 
-This repository contains A Stone In Rain - A 2D game built in GDevelop set on a rainy day at a garden patio, focusing on stillness, gentle interaction, and quiet observation.
-
----
+This repository contains [A Stone In Rain]() - A 2D game built in GDevelop set on a rainy day at a garden patio.
 
 ## Project Contents
 
