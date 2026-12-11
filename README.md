@@ -1,6 +1,6 @@
 # 🪨 A Stone In Rain
 
-This repository contains [A Stone In Rain]() - A 2D game built in GDevelop set on a rainy day at a garden patio.
+This repository contains [A Stone In Rain](https://musman-uk.itch.io/a-stone-in-rain) - A 2D game built in GDevelop set on a rainy day at a garden patio.
 
 ## Project Contents
 
