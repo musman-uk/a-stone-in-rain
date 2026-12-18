@@ -7,7 +7,7 @@ This repository contains [A Stone In Rain](https://musman-uk.itch.io/a-stone-in-
 A short summary of what each part of the project contains:
 
 `assets/` – sprites, audio, fonts, and visual elements  
-`export/` – exportered builds  
+`exports/` – exportered builds  
 `game/` – core GDevelop project files, scenes, and event logic  
 `.gitignore` – project‑level ignore rules  
 `README.md` – main overview of the project  
