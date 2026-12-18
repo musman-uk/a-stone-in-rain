@@ -79,19 +79,19 @@
 
 ## 5. Roadmap
 
-### v0.1.0 — Prototype
+### v0.1.0 – Prototype
 - Implement stable stone drag, stillness hold timer, and 7×3 slot bloom placement  
 - Add rain ambience loop and tactile stone/patio audio cues  
 - Introduce patio wetness progression and end‑of‑session clearing sequence  
 - Validate no‑fail interaction model across active and idle paths  
 - Prepare first exportable build  
 
-### v0.2.0 — Atmosphere Pass
+### v0.2.0 – Atmosphere Pass
 - Refine cloud drift, rain angle tilt, and splash/ripple layering  
 - Tune glow feedback, shadow scaling, and flower growth tweens  
 - Improve visual consistency across sky brightness, patio wet sheen, and overlay fades  
 
-### v1.0.0 — First Release
+### v1.0.0 – First Release
 - Finalise core ritual pacing and reflective outcome messages  
 - Polish Main Menu, About, and staggered End screen transitions  
 - Ensure stable performance and deterministic behaviour  
